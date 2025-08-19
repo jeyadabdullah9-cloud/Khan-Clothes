@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Khan Clothing Store</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif; text-align: center;
+    }
+    body {
+      line-height: 1.6;
+      background: #f5f5f5;
+      color: #333;  text-align: center;
+    }
+    header {
+      background: #111;
+      color: #fff;
+      padding: 20px;  text-align: center;
+    }
+    header h1 {
+      text-align: center;
+      font-size: 4rem;
+    }
+
+    .boss{
+      background-color: goldenrod;
+      border: 5px solid #f5f5f5;
+      border-left: 380px solid #f5f5f5;
+      border-right: 380px solid #f5f5f5;
+      border-radius: 40%;
+      text-align: center;
+    }
+
+    nav {
+      display: flex;
+      justify-content:space-around;
+      margin-top: 10px;  text-align: center;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;  text-align: center;
+    }
+    nav a:hover {
+      color: #ff4757;
+    }
+
+    .hero {
+      background: url('ai-generated-clothing-store-display-cases-and-racks-with-clothes-ai-generated-image-photo.jpg') no-repeat center center/cover;
+      height: 400px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.7);
+      font-size: 3rem;  text-align: center;
+    }
+
+    .section {
+      padding: 40px;
+      max-width: 1200px;
+      margin: auto;  
+    }
+    .section h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 2rem;
+      color: #222;  
+    }
+
+    /* Product grid */
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;  text-align: center;
+    }
+    .product {
+      background: #fff;
+      border-radius: 8px;
+      padding: 20px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .product img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 8px;  text-align: center;
+    }
+    .product h3 {
+      margin: 15px 0 10px;  text-align: center;
+    }
+    .product p {
+      color: #666;  text-align: center;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 15px;
+      background: #ff4757;
+      color: #fff;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      text-decoration: none;  text-align: center;
+    }
+    .btn:hover {
+      background: #e84118;  text-align: center;
+    }
+
+    footer {
+      background: #111;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Khan Clothing Store</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#shop">Shop</a>
+      <a href="#Collection For Men">Collection For Men</a>
+      <a href="#Collection For Women">Collection For Women</a>
+      <a href="#Collection For kids">Collection For kids</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+
+
+  <section id="home" class="hero">
+    <h2>Style Meets Comfort</h2>
+  </section>
+
+
+
+  <section id="shop" class="section">
+    <h2 class="boss">Our Collection</h2></section>
+
+
+
+    <section id="Collection For Men" class="section" style="border-top: 0px;">
+    <h2 class="boss">Collection For Men</h2>
+    <div class="products">
+      <div class="product">
+        <img src="6908f075853955.5c58ba72acb59.png" alt="T-Shirt">
+        <h3>Classic T-Shirt</h3>
+        <p>$25.00</p>
+        <a href="#" class="btn">Add to Cart</a>
+      </div>
+      <div class="product">
+        <img src="il_1080xN.4359246569_kwpn.webp" alt="Jacket">
+        <h3>Leather Jacket</h3>
+        <p>$125.00</p>
+        <a href="#" class="btn">Add to Cart</a>
+      </div>
+      <div class="product">
+        <img src="60a1568ae13f6ec45abf461048d97080.jpg" alt="Jeans">
+        <h3>Blue Jeans</h3>
+        <p>$50.00</p>
+        <a href="#" class="btn">Add to Cart</a>
+      </div>
+      <div class="product">
+        <img src="Denim_Blue-Jean_19511-BMC90_40_outfitter.avif" alt="Dress">
+        <h3>Summer Dress</h3>
+        <p>$65.00</p>
+        <a href="#" class="btn">Add to Cart</a>
+      </div>
+    </div>
+  </section>
+
+
+
+    <section id="Collection For Women" class="section">
+    <h2  class="boss">Collection For Women</h2>
+        <div class="products">
+      <div class="product">
+        <img src="1739933738_7a98ad4a-8070-4462-bed6-09a88b287a4f.webp" alt="T-Shirt">
+        <h3>Classic T-Shirt</h3>
+        <p>$35.00</p>
+        <a href="#" class="btn">Add to Cart</a>
+      </div>
+      <div class="product">
+        <img src="w920_q60.avif" alt="Jacket">
+        <h3>Leather Jacket</h3>
+        <p>$111.00</p>
+        <a href="#" class="btn">Add to Cart</a>
+      </div>
+      <div class="product">
+        <img src="14720009747692901015.jpg" alt="Jeans">
+        <h3>Blue Jeans</h3>
+        <p>$80.00</p>
+        <a href="#" class="btn">Add to Cart</a>
+      </div>
+      <div class="product">
+        <img src="il_794xN.1811364858_fvou.avif" alt="Dress">
+        <h3>Summer Dress</h3>
+        <p>$160.00</p>
+        <a href="#" class="btn">Add to Cart</a>
+      </div>
+    </div>
+  </section>
+
+
+      <section id="Collection For kids" class="section">
+    <h2  class="boss">Collection For kids</h2>
+        <div class="products">
+      <div class="product">
+        <img src="67978_3SK_110_02.avif" alt="T-Shirt">
+        <h3>Classic T-Shirt</h3>
+        <p>$35.00</p>
+        <a href="#" class="btn">Add to Cart</a>
+      </div>
+      <div class="product">
+        <img src="New-Toddler-Fashion-Children-Leather-Jacket.jpg" alt="Jacket">
+        <h3>Leather Jacket</h3>
+        <p>$105.00</p>
+        <a href="#" class="btn">Add to Cart</a>
+      </div>
+      <div class="product">
+        <img src="file.jpg" alt="Jeans">
+        <h3>Blue Jeans</h3>
+        <p>$63.00</p>
+        <a href="#" class="btn">Add to Cart</a>
+      </div>
+      <div class="product">
+        <img src="Hrsba-Kids-Summer-Dress-Casual-Sleeveless-Dress-for-Girls-Children-s-Summer-Cotton-And-Silk-Camisole-Dress-For-Girls-On-Beach-Vacation-Floral-Dress_a08ae01e-cbcd-497e-a863-72775cc817f8.cd8e6bdbe92f8f84025e93efd92ac3be.webp" alt="Dress">
+        <h3>Summer Dress</h3>
+        <p>$55.00</p>
+        <a href="#" class="btn">Add to Cart</a>
+      </div>
+    </div>
+  </section>
+
+
+
+
+  <section id="about" class="section">
+    <h2 class="boss">About Us</h2>
+      <p>
+    Welcome to <strong>Khan Clothing Store</strong>, your number one destination for
+    stylish, affordable, and high-quality clothing. Founded with a passion for fashion,
+    we believe that great style should be accessible to everyone. From everyday basics
+    to statement outfits, our collection is designed to make you feel confident and
+    comfortable no matter the occasion.
+  </p>
+  <p>
+    Our journey started with a small vision: to create a clothing brand that combines
+    the latest trends with timeless classics while keeping quality and comfort at the
+    heart of everything we do. Over the years, we’ve grown into a trusted name in
+    fashion, serving customers who value both style and substance. Each piece in our
+    store is carefully selected or designed to ensure durability, comfort, and a touch
+    of modern elegance.
+  </p>
+  <p>
+    Beyond fashion, we care deeply about sustainability and ethical practices. We aim to
+    reduce waste, support fair labor, and source responsibly whenever possible. Our
+    mission is to deliver not only clothes that look good but also choices you can feel
+    good about.
+  </p>
+  <p>
+    Thank you for choosing Khan Clothing Store. Your trust inspires us to keep innovating,
+    improving, and delivering the best shopping experience possible. We look forward to
+    being a part of your style journey for years to come!
+  </p>
+  </section>
+
+  <section id="contact" class="section">
+    <h2 class="boss">Contact Us</h2>
+    <p>Email: support@khanclothing.com</p>
+    <p>Phone: +123 456 7890</p>
+    <P>Youtube: @animationseries_9</P>
+    <p>Facebook: JS sports</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Khan Clothing Store | All Rights Reserved</p>
+  </footer>
+</body>
+</html>
